@@ -1,0 +1,6 @@
+*.ini
+otimizador_backups/
+estado.txt
+Thumbs.db
+desktop.ini
+.vscode/
